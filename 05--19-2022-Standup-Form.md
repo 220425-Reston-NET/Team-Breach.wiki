@@ -16,10 +16,10 @@ Joshua Henry
 
 Jordan Lopez
 
-* What is done yesterday - N/A
-* What they are going to do today - N/A
-* What problems/blockers they had - N/A
-* Escalation - N/A
+* What is done yesterday - Finished debugging on all the project. Started SQL database connection.
+* What they are going to do today - continued to implement SQL database. established connection. worked on debugging.
+* What problems/blockers they had - none
+* Escalation - none
 
 Rosalind Fowlkes
 
